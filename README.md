@@ -2,6 +2,6 @@
 # New Project
 
 This project was created from local system.
-created by Shradha Khapra
-=======
+created by Shradha Khapra.
+
 # project2
